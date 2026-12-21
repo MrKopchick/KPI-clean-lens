@@ -1,0 +1,13 @@
+{
+  "name": "cleanlens-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm --workspace @cleanlens/core run test",
+    "typecheck": "npm --workspace @cleanlens/core run typecheck && npm --workspace @cleanlens/web-demo run typecheck && npm --workspace @cleanlens/extension run typecheck",
+    "build": "npm --workspace @cleanlens/core run build && npm --workspace @cleanlens/web-demo run build && npm --workspace @cleanlens/extension run build",
+    "dev:demo": "npm --workspace @cleanlens/web-demo run dev"
+  }
+}
